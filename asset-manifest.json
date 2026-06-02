@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/nola-capital-platform/static/css/main.e6c13ad2.css",
+    "main.js": "/nola-capital-platform/static/js/main.49ece190.js",
+    "static/js/453.be7536cf.chunk.js": "/nola-capital-platform/static/js/453.be7536cf.chunk.js",
+    "index.html": "/nola-capital-platform/index.html",
+    "main.e6c13ad2.css.map": "/nola-capital-platform/static/css/main.e6c13ad2.css.map",
+    "main.49ece190.js.map": "/nola-capital-platform/static/js/main.49ece190.js.map",
+    "453.be7536cf.chunk.js.map": "/nola-capital-platform/static/js/453.be7536cf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.49ece190.js"
+  ]
+}
